@@ -82,20 +82,12 @@ Cybersecurity enthusiast passionate about programming, Linux, and understanding 
   <a href="https://tryhackme.com/p/NA01R" target="_blank">
     <img src="https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe" />
   </a>
+
+<a href="https://github.com/na01r" target="_blank">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</a>
 </p>
 
-### 📊 GitHub Stats
-
-<p align="center">
-  <a href="https://github.com/na01r">
-    <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api?username=na01r&show_icons=true&theme=tokyonight&title_color=9472ff&icon_color=9472ff&hide_border=true&bg_color=00000000&count_private=true&cache_seconds=21600" alt="GitHub Stats" />
-  </a>
-  <a href="https://github.com/na01r">
-    <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=na01r&layout=compact&theme=tokyonight&title_color=9472ff&icon_color=9472ff&hide_border=true&bg_color=00000000&langs_count=8" alt="Top Languages" />
-  </a>
-</p>
-
----
 
 <p align="center">
   <i>Learning by doing. Building with purpose.</i>
