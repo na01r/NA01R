@@ -3,9 +3,7 @@
     <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=9472ff&fontSize=54&height=90&width=602&text=Hello!%20I'm%20NA01R" alt="Hello! I'm NA01R" />
   </a>
 </p>
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=na01r&style=for-the-badge&color=9472ff&label=PROFILE+VIEWS" alt="Profile Views" />
-</p>
+
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=600&size=26&pause=1000&color=a371f7&center=true&vCenter=true&width=400&height=44&lines=Cybersecurity%20Enthusiast;Python%20Developer" alt="Typing headlines" />
